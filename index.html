@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sehyun Chin — master's student at Sungkyunkwan University researching reliable and efficient vision-language models.">
+<meta name="color-scheme" content="light dark">
+<title>Sehyun Chin | AI Research</title>
+<style>
+:root{color-scheme:light;--bg:#f8f9f7;--paper:#fff;--ink:#202a29;--muted:#62706d;--accent:#23645c;--line:#dce3df;--soft:#eef4f0;--shadow:0 18px 50px rgba(24,49,40,.06)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.65}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}button,a{touch-action:manipulation}a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}button{font:inherit;cursor:pointer}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+.topbar{max-width:1100px;margin:auto;padding:18px 30px;display:flex;align-items:center;gap:28px;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;color:var(--ink);font-size:15px;font-weight:680;white-space:nowrap}.brand-mark{background:var(--accent);color:#fff;border-radius:7px;padding:4px 8px;font-size:12px;letter-spacing:.08em}.topbar nav{display:flex;align-items:center;gap:23px;font-size:13px;font-weight:540}.topbar nav a{color:var(--muted)}.topbar nav a:hover,.topbar nav a[aria-current="location"]{color:var(--accent)}.actions{display:flex;align-items:center;gap:10px}.theme,.menu{display:grid;place-items:center;width:35px;height:35px;border:1px solid var(--line);background:var(--paper);border-radius:8px;color:var(--ink)}.menu{display:none}.theme svg,.menu svg{width:17px;height:17px}
+.wrap{width:min(1040px,calc(100% - 64px));margin:0 auto}
+.hero{padding:68px 0 45px;display:grid;grid-template-columns:1.45fr .75fr;gap:55px;align-items:center;border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;margin:0 0 12px}h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(48px,6vw,78px);font-weight:400;line-height:1.05;letter-spacing:-.055em;margin:0 0 15px}h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:34px;letter-spacing:-.025em;line-height:1.1;margin:0 0 24px}h3{font-size:17px;line-height:1.4;margin:0 0 8px;font-weight:650}.headline{font-size:21px;font-weight:520;line-height:1.5;margin:0 0 18px;color:var(--accent)}.intro{max-width:650px;color:var(--muted);margin:0}.links{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:25px}.primary,.secondary{padding:10px 17px;display:inline-flex;align-items:center;gap:8px;border-radius:7px;font-size:14px;font-weight:600;text-decoration:none}.primary{background:var(--accent);color:white}.secondary{border:1px solid var(--line);background:var(--paper);color:var(--ink)}.primary:hover,.secondary:hover{text-decoration:none;filter:brightness(.93)}.links svg{width:15px;height:15px}
+.profile{padding:28px 26px;background:var(--paper);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow)}.profile .photo{display:block;width:132px;max-width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center;border-radius:7px;margin:0 auto 18px}.profile .label{font-size:12px;font-weight:650;color:var(--muted);margin:0 0 6px}.profile strong{display:block;font-size:17px;line-height:1.45}.profile p{margin:4px 0 0;color:var(--muted);font-size:14px}.profile hr{border:none;border-top:1px solid var(--line);margin:21px 0}.tags{display:flex;flex-wrap:wrap;gap:7px}.tag{background:var(--soft);color:var(--accent);border-radius:5px;padding:4px 8px;font-size:12px;font-weight:540}
+section{padding:43px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px}.section-head p{font-size:13px;color:var(--muted);margin:0 0 20px}.interests{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.research-item{border-top:2px solid var(--accent);padding:16px 0 0}.research-item p{color:var(--muted);font-size:14px;margin:0}.project-list{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:24px;display:flex;flex-direction:column}.status{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin:0 0 12px}.project p:not(.status){color:var(--muted);margin:0 0 16px;font-size:14px}.project .tags{margin-top:auto}
+.entry{display:grid;grid-template-columns:155px 1fr;gap:20px;padding:20px 0;border-top:1px solid var(--line)}.entry:first-of-type{border-top:0;padding-top:0}.entry:last-child{padding-bottom:0}.date{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums;padding-top:3px}.entry h3{margin:0 0 3px}.entry p{margin:0;color:var(--muted);font-size:14px}.details{font-size:13px;margin-top:12px;color:var(--muted)}.pub-type{display:inline-block;font-size:11px;color:var(--accent);font-weight:650;background:var(--soft);padding:3px 8px;border-radius:4px;margin-top:8px}.foot{display:flex;justify-content:space-between;gap:15px;padding:25px 0 35px;font-size:12px;color:var(--muted)}
+[hidden]{display:none!important}.skip{position:absolute;top:-100px;left:20px;background:var(--accent);color:white;padding:8px 12px;z-index:99}.skip:focus{top:10px}.theme:active,.menu:active{transform:scale(.97)}
+html[data-theme="dark"]{color-scheme:dark;--bg:#161d1c;--paper:#202a28;--ink:#e5ece8;--muted:#a6b7af;--accent:#91c9b8;--line:#364440;--soft:#293e36;--shadow:none}html[data-theme="dark"] .primary,html[data-theme="dark"] .brand-mark{color:#172420}
+@media(max-width:850px){.topbar nav{gap:13px}.hero{gap:25px}.profile{padding:22px}.topbar{padding:14px 24px}.wrap{width:calc(100% - 48px)}}
+@media(max-width:680px){html{scroll-padding-top:78px}.wrap{width:calc(100% - 36px)}.topbar{padding:12px 18px}.menu{display:grid}.topbar nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:15px 20px;flex-direction:column;align-items:stretch;gap:0}.topbar nav.open{display:flex}.topbar nav a{padding:10px 4px}.hero{grid-template-columns:1fr;padding:42px 0 30px;gap:25px}.headline{font-size:19px}.profile{padding:20px}.interests,.project-list{grid-template-columns:1fr}.interests{gap:20px}.project{padding:20px}.entry{grid-template-columns:1fr;gap:5px;padding:17px 0}.date{padding:0}.section-head{display:block}.section-head p{margin-top:-12px}section{padding:32px 0}h2{font-size:30px}.foot{flex-wrap:wrap}.brand-mark{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{header,.links,.foot .back{display:none}body{background:white;color:black}.wrap{width:100%}.profile,.project{box-shadow:none}section{break-inside:avoid}.hero{padding-top:0}.hero h1{font-size:40px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="topbar">
+<a class="brand" href="#top"><span class="brand-mark">SC</span> Sehyun Chin</a>
+<nav id="navigation" aria-label="Main navigation">
+<a href="#research">Research</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#awards">Awards</a><a href="CV.pdf" target="_blank" rel="noopener">CV</a>
+</nav>
+<div class="actions">
+<button type="button" class="theme" aria-label="Switch color theme" title="Switch color theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M20.7 14.2a9 9 0 0 1-10.9-10.9A9 9 0 1 0 20.7 14.2Z"/></svg></button>
+<button type="button" class="menu" aria-controls="navigation" aria-expanded="false" aria-label="Open navigation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+</div></div></header>
+<main class="wrap" id="main">
+<div class="hero" id="top">
+<div><p class="eyebrow">M.S. Student · Sungkyunkwan University</p>
+<h1>Sehyun Chin</h1>
+<p class="headline">Reliable and efficient vision-language models.</p>
+<p class="intro">I am a master's student in Computer Science Education at Sungkyunkwan University, with a background in AI software. My research focuses on reasoning, hallucination, and model evaluation in vision-language models, especially where and why failures arise across perception, grounding, and reasoning.</p>
+<div class="links"><a class="primary" href="CV.pdf" target="_blank" rel="noopener">Download CV <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg></a>
+<a class="secondary" id="github-link" target="_blank" rel="noopener" hidden>GitHub ↗</a><a class="secondary" href="mailto:sehyun2004@gmail.com">Email</a><a class="secondary" href="#research">Research ↓</a></div></div>
+<aside class="profile" aria-label="Research profile"><img class="photo" id="profile-photo" src="profile.jpg" alt="Sehyun Chin"><p class="label">Current affiliation</p><strong>Sungkyunkwan University</strong><p>Department of Computer Education<br>General Graduate School · Seoul, Korea</p><hr><p class="label">Research keywords</p><div class="tags"><span class="tag">Multimodal AI</span><span class="tag">VLM</span><span class="tag">Trustworthy AI</span><span class="tag">Efficient inference</span></div></aside>
+</div>
+<section id="research">
+<h2>Research interests</h2>
+<div class="interests">
+<article class="research-item"><h3>Vision-language understanding</h3><p>Multimodal reasoning, visual grounding, and alignment between visual evidence and language.</p></article>
+<article class="research-item"><h3>Model reliability</h3><p>Hallucination detection, internal error signals, and confidence in model predictions.</p></article>
+<article class="research-item"><h3>Efficient inference</h3><p>Adaptive computation and early-exit strategies for reducing the cost of error detection.</p></article>
+</div>
+</section>
+<section id="projects">
+<div class="section-head"><h2>Research projects</h2><p>Work in progress</p></div>
+<div class="project-list">
+<article class="project"><p class="status">Ongoing research</p><h3>Efficient pre-generation hallucination detection</h3><p>Investigating layer-wise representations and adaptive early exits to detect hallucination risk in vision-language models before generating an answer, with the goal of reducing computation while preserving detection performance.</p><div class="tags"><span class="tag">VLM</span><span class="tag">Probing</span><span class="tag">Early exit</span></div></article>
+<article class="project"><p class="status">Ongoing research</p><h3>Visual metacognition in driving scenarios</h3><p>Exploring spatial reasoning and risk-sensitive evaluation of vision-language models in driving-related visual question answering, including how models use and respond to visual evidence.</p><div class="tags"><span class="tag">Spatial reasoning</span><span class="tag">Driving VQA</span><span class="tag">Evaluation</span></div></article>
+</div>
+</section>
+<section id="publications">
+<div class="section-head"><h2>Publications &amp; presentations</h2></div>
+<div class="entry"><div class="date">Aug 2026</div><div><h3>2026 Summer Conference, Korean Association of Computer Education</h3><p>Sehyun Chin · Busan, Korea</p><span class="pub-type">Oral presentation</span></div></div>
+<div class="entry"><div class="date">Jun 2026</div><div><h3>2026 Summer Conference, Korea Data Science Society</h3><p>Sehyun Chin · Suwon, Korea</p><span class="pub-type">Poster presentation</span></div></div>
+</section>
+<section id="education"><h2>Education</h2>
+<div class="entry"><div class="date">Feb 2026 – Present</div><div><h3>Sungkyunkwan University</h3><p>Master's student, Computer Science Education · General Graduate School</p><p>Seoul, Korea</p></div></div>
+<div class="entry"><div class="date">Feb 2023 – Feb 2026</div><div><h3>Tech University of Korea</h3><p>B.S. in AI Software</p><p>Siheung, Korea</p></div></div>
+</section>
+<section id="awards"><h2>Awards &amp; honors</h2>
+<div class="entry"><div class="date">Aug 2026</div><div><h3>Outstanding Paper Award (우수논문상)</h3><p>Korean Association of Computer Education</p></div></div>
+</section>
+<section id="experience"><h2>Experience &amp; training</h2>
+<div class="entry"><div class="date">Jun – Dec 2025</div><div><h3>SK Networks Family AI Camp</h3><p>Data analytics, machine learning, deep learning, and large language model projects.</p></div></div>
+<div class="entry"><div class="date">Feb 2024 – Feb 2025</div><div><h3>Researcher, CONNECTWELL</h3><p>Site maintenance · Korea</p></div></div>
+</section>
+<footer class="foot"><span>© <span id="year">2026</span> Sehyun Chin</span><a class="back" href="#top">Back to top ↑</a></footer>
+</main>
+<script>
+/* Configure only verified public URLs. Use a relative path for a real photo. */
+const PROFILE = { github: "https://github.com/chinsehyun", photo: "" };
+const github = document.getElementById('github-link');
+if (/^https:\/\/github\.com\/[A-Za-z0-9-]+\/?$/.test(PROFILE.github)) { github.href = PROFILE.github; github.hidden = false; }
+const photo = document.getElementById('profile-photo');
+if (PROFILE.photo) {photo.src = PROFILE.photo; photo.addEventListener('load', () => photo.style.display = 'block');}
+const root=document.documentElement, themeButton=document.querySelector('.theme');
+const setTheme=(theme)=>{root.dataset.theme=theme;themeButton.setAttribute('aria-label',theme==='dark'?'Switch to light mode':'Switch to dark mode');};
+let theme;try{theme=localStorage.getItem('sc-theme')}catch{}
+setTheme(theme==='dark'||theme==='light'?theme:window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+themeButton.addEventListener('click',()=>{const next=root.dataset.theme==='dark'?'light':'dark';setTheme(next);try{localStorage.setItem('sc-theme',next)}catch{}});
+const menu=document.querySelector('.menu'),nav=document.querySelector('#navigation');
+function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open navigation')}
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close navigation':'Open navigation')});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
